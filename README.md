@@ -11,6 +11,7 @@ The CSV column `expected_output` is also used as the output port name.
 
 ## Layout
 | Path | Content |
+|---|---|
 | `tb/` | Self-checking testbench |
 | `data/` | Practice data (input) |
 | `validation/` | Validation table |
