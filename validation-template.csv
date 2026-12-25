@@ -1,4 +1,4 @@
 test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,1,,,results/xrun.log (case T08)
-T02,Missing or empty input,x,,,results/xrun.log (case M01)
-T03,Constraint violation,0,,,results/xrun.log (case C01)
+T01,Normal input,1,1,PASS,results/waveform.png (case T08: 75-85 ns)
+T02,Missing or empty input,x,x,PASS,results/waveform.png (case M01: 165-175 ns)
+T03,Constraint violation,0,0,PASS,results/waveform.png (case C01: from 185 ns)
