@@ -20,9 +20,8 @@ The CSV column `expected_output` is also used as the output port name.
 ## Run (Cadence NC-Verilog)
 From the repository root:
 
-    ncverilog +access+rwc src/digital_controller.v tb/digital_controller_tb.v
-
-Add `+gui` to view the waveform in SimVision, then type `run`.
+ `ncverilog digital_controller.v digital_controller_tb.v +access+rwc +gui`
+then press `enter`
 
 
 ## How the inputs lead to the output
